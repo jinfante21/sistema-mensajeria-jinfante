@@ -1,0 +1,154 @@
+/* RESET */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* CONTENEDOR GENERAL */
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+  flex: 0 0 260px;
+  border-right: 1px solid #ddd;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ESTADO DEL USUARIO */
+.user-status {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  transition: background-color 0.2s ease;
+}
+
+.user-status:hover {
+  background-color: #f3f0ff;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.user-text h4 {
+  margin: 0;
+  font-size: 14px;
+}
+
+.user-text p {
+  margin: 0;
+  font-size: 12px;
+  color: gray;
+}
+
+.user-icons span {
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+/* NUEVO CHAT */
+.new-chat {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+.new-chat button {
+  background: #b8a9e5;
+  border: none;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.new-chat button:hover {
+  background-color: #9f8fe0;
+}
+
+/* LISTA DE CONTACTOS */
+.contact-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact {
+  display: flex;
+  align-items: flex-start;   /* CLAVE para que el texto caiga bien */
+  gap: 10px;
+  padding: 0.9rem;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.contact:hover {
+  background-color: #f3f0ff;
+}
+
+/* TEXTO CONTACTO */
+.contact-text h5 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.contact-text p {
+  margin: 2px 0 0;
+  font-size: 13px;
+  color: #555;
+  line-height: 1.3;
+}
+
+/* AVATAR */
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+/* SECCIÓN PRINCIPAL */
+.main-content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* BLOQUE CENTRAL */
+.main-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 420px;
+}
+
+/* LOGO */
+.logo {
+  width: 120px;
+  height: 120px;
+  padding: 20px;
+  background: #b8a9e5;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+/* TEXTO PRINCIPAL */
+.main-wrapper h2 {
+  margin: 0.5rem 0;
+}
+
+.main-wrapper p {
+  font-size: 14px;
+  color: #555;
+}
